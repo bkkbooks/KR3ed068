@@ -1,0 +1,121 @@
+canonical_identifier: bkk:krp/KR3ed068/v1
+canonical_location: https://kanripo.org/bkk/KR3ed068/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 行軍方便便方
+  identifiers:
+    krp: KR3ed068
+  tags:
+    kr-categories: KR3ed
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ed068.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR3ed068_001.yaml, hash: 'sha256:d2d3abb6d0f2f12c69c858c7f9ed0f60c2c4272e64f963039d97cbd647378bdc'}
+  - {seq: 2, filename: KR3ed068_002.yaml, hash: 'sha256:9bf7b2cb1343fa2fc6dcc4ca704ce06fb6a522bd5a9f0b4b3e63cb6c3f6e1ab4'}
+  - {seq: 3, filename: KR3ed068_003.yaml, hash: 'sha256:b38fc0af4483d83c3c013830f18516cf07480b1a0f905c82ac625987226d6dcd'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ed068_001.markers.yaml, hash: 'sha256:e22433baddffbddf3ccd1cb2fe4f7bf65d0e6742561e69068b8a0e18eed219bd'}
+  - {seq: 2, role: markers, filename: assets/KR3ed068_002.markers.yaml, hash: 'sha256:6067caf766ca79263557d24695f71589961c9d7dac17582b58c8f3635c16e16e'}
+  - {seq: 3, role: markers, filename: assets/KR3ed068_003.markers.yaml, hash: 'sha256:ad2bd8cda4800bb9623d60ad2efc7287543c426241ec538a773666759e77b947'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ed068_jc_001-d2.h1s1
+    span:
+    - body
+    - 0
+    - 4286
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ed068_jc_001-d2d2
+    span:
+    - body
+    - 2
+    - 1682
+  label: 備豫
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ed068_jc_001-d2d3
+    span:
+    - body
+    - 1682
+    - 4286
+  label: 杜防
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ed068_jc_002-d3.h1s1
+    span:
+    - body
+    - 0
+    - 13645
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ed068_jc_002-d3d2
+    span:
+    - body
+    - 2
+    - 4846
+  label: 療傷
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ed068_jc_002-d3d3
+    span:
+    - body
+    - 4846
+    - 13645
+  label: 愈疾
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed068_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 6531
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ed068_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 3188
+  label: 救解
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ed068_jc_003-d4d3
+    span:
+    - body
+    - 3188
+    - 6531
+  label: 遺餘
+  type: section
+  level: 2
+hash: sha256:f21767f683a9e1a451f72a670b391d540967fe70aebaad83524cdea889775c5a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
